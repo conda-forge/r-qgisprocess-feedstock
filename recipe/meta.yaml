@@ -3,7 +3,7 @@
 
 package:
   name: r-qgisprocess
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 715f5f51c4e8554a6561141e34fc256918367442366e820198be8966492f4629
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
